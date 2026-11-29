@@ -7,29 +7,21 @@
 
 ## About Me
 
-I build products at the intersection of technology, business strategy and customer value, transforming complex challenges into scalable solutions.
+Product leader with an enterprise software engineering foundation, building AI-native B2B SaaS products from discovery through delivery and growth.
 
-Currently VP of Product Growth at WRTH, with a background in enterprise software engineering at HCLTech and a Master's in Engineering Management from the University of Colorado Boulder (4.0 GPA).
+Currently VP of Product Growth at WRTH. Previously developed enterprise banking software at HCLTech. MS in Engineering Management, University of Colorado Boulder (4.0 GPA).
 
-I combine technical depth, strategic thinking and commercial acumen to drive product innovation, navigate ambiguity and deliver meaningful business outcomes.
-
-My approach brings together an engineer's precision, a strategist's perspective and a founder's ownership mindset.
+**My focus:** AI products · Zero-to-one development · Growth infrastructure · Technical product execution
 
 ## 🏆 Career Highlights
 
-- **Product Leadership:** Progressed from Founding Product Manager to VP of Product Growth, leading cross-functional teams and driving product strategy for an AI-native commerce platform.
-
-- **Zero-to-One Innovation:** Led the development and launch of an NFC-enabled companion application, connecting physical assets with digital verification, customer activation and campaign attribution.
-
-- **Growth Infrastructure:** Established growth systems encompassing CRM automation, lead scoring, customer segmentation, lifecycle engagement and go-to-market execution.
-
-- **Technical Product Ownership:** Drove critical product decisions across system architecture, API integrations, authentication, database infrastructure and MVP development.
-
-- **AI Product Development:** Contributed to AI-powered SaaS products spanning conversational AI, intelligent lead management, workflow automation and CRM integrations.
-
-- **Enterprise Engineering:** Developed and optimized mission-critical banking solutions for Deutsche Bank, supporting over $10M in daily transactions.
-
-- **Strategic Leadership:** Served as President of Outreach at CU Boulder, representing graduate student interests and driving institutional initiatives alongside university leadership.
+- **Product leadership:** Advanced from Founding Product Manager to VP of Product Growth at WRTH, leading a five-member team across product and growth initiatives.
+- **Product launch:** Led product development of an NFC companion application connecting physical assets to digital verification and campaign attribution.
+- **Growth infrastructure:** Established QR/NFC campaign tracking standards, HubSpot campaign hierarchies and CRM attribution workflows.
+- **Technical ownership:** Drove 15+ product and technical decisions spanning authentication, verification URLs, database infrastructure and integrations.
+- **AI SaaS:** Contributed to conversational AI, intelligent lead management and workflow automation products at VoiceBotics AI.
+- **Enterprise engineering:** Developed banking solutions for Deutsche Bank supporting $10M+ in daily transactions.
+- **University leadership:** Served as President of Outreach at CU Boulder, representing graduate student interests in institutional initiatives.
 
 ## 🎯 Core Competencies
 
@@ -48,7 +40,18 @@ My approach brings together an engineer's precision, a strategist's perspective 
 
 ## 🚀 Featured Product Portfolio
 
-Independent product initiatives addressing real-world business challenges through artificial intelligence, intelligent automation, data-driven decision-making and scalable technology.
+Independent product concepts addressing real-world business challenges. The roadmap below describes proposed capabilities, not shipped products.
+
+| Initiative | Product discipline | Status |
+|---|---|---|
+| SignalIQ | AI product discovery | Planned — first priority |
+| GrowthOS | Growth analytics | Planned |
+| AssetPass | Technical product management | Planned |
+| ResolveAI | Enterprise AI automation | Planned |
+| PrioritizeIQ | Product investment strategy | Planned |
+| DeliveryIQ | Engineering delivery | Planned |
+
+All prototypes will use public or synthetic data, without proprietary employer materials.
 
 ### 01. SignalIQ | AI Product Intelligence Platform
 
@@ -277,7 +280,6 @@ Academic Focus: Engineering Design, Control Systems, Programming, Systems Engine
 - Certified Associate in Project Management (CAPM)
 - AWS Certified Cloud Practitioner
 - Google Data Analytics
-- Agile Project Management
 
 ## 💡 My Product Philosophy
 
