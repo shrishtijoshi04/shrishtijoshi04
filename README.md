@@ -40,11 +40,11 @@ Currently VP of Product Growth at WRTH. Previously developed enterprise banking 
 
 ## 🚀 Featured Product Portfolio
 
-Independent product concepts addressing real-world business challenges. The roadmap below describes proposed capabilities, not shipped products.
+Independent product concepts addressing real-world business challenges. The roadmap distinguishes published prototypes from proposed capabilities.
 
 | Initiative | Product discipline | Status |
 |---|---|---|
-| SignalIQ | AI product discovery | Planned — first priority |
+| [SignalIQ](https://github.com/shrishtijoshi04/SignalIQ) | AI product discovery | V2 prototype published |
 | GrowthOS | Growth analytics | Planned |
 | AssetPass | Technical product management | Planned |
 | ResolveAI | Enterprise AI automation | Planned |
@@ -54,6 +54,10 @@ Independent product concepts addressing real-world business challenges. The road
 All prototypes will use public or synthetic data, without proprietary employer materials.
 
 ### 01. SignalIQ | AI Product Intelligence Platform
+
+[Source code](https://github.com/shrishtijoshi04/SignalIQ) · [Live demo](https://shrishtijoshi04.github.io/SignalIQ/) · [PRD](https://github.com/shrishtijoshi04/SignalIQ/blob/main/docs/PRODUCT.md)
+
+V2 implements local rule-based feedback classification, segment analytics, interactive evidence charts, RICE scoring and a suggested roadmap. LLM capabilities remain proposed.
 
 An AI-powered platform designed to transform unstructured customer feedback, support tickets and feature requests into actionable product insights and prioritized opportunities.
 
