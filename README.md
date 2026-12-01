@@ -1,3 +1,5 @@
+<img src="Shreya%20Joshi%20Product%20Leadership%20Banner.webp" alt="Shrishti Joshi — Product leadership, AI, growth strategy and technical product management" width="100%" />
+
 <img align="right" src="https://avatars.githubusercontent.com/u/233144592?v=4" width="160" alt="Profile portrait" />
 
 # Shrishti Joshi
