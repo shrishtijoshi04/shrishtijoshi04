@@ -21,25 +21,66 @@ San Francisco Bay Area | Open to Product Management, Growth PM, Technical PM and
 
 ## Professional experience
 
-### WRTH — VP of Product Growth | Oct 2026–present
-Lead growth product strategy across acquisition, activation and commercialization. Establish measurement standards and align product, engineering and go-to-market teams around customer journeys and launch readiness.
+### WRTH — AI-native commerce platform
+#### VP of Product Growth | Oct 2026–Present
+- Lead product growth across acquisition, activation and commercialization, aligning product, engineering and go-to-market priorities.
+- Established a campaign attribution framework connecting physical events, QR codes, NFC interactions, landing pages and CRM records.
+- Defined HubSpot lead scoring, contact segmentation and campaign reporting requirements to support qualified pipeline development.
+- Coordinated vendor onboarding, event registration and creator acquisition workflows, including form requirements and campaign measurement.
+- Drive launch readiness through cross-functional requirements reviews, dependency management, acceptance criteria and activation planning.
 
-### WRTH — Founding Product Manager, Growth | May–Sep 2026
-Shaped zero-to-one NFC product requirements, verification experiences, CRM campaign architecture and phased technical delivery. Translated business objectives into actionable product requirements and integration decisions.
+#### Founding Product Manager – Growth | May–Sep 2026
+- Shaped the zero-to-one NFC companion application, defining tag read/write workflows, digital verification journeys and campaign attribution requirements.
+- Partnered with engineering on phased delivery, separating core verification and tracking from future inventory synchronization and unified authentication.
+- Established parent/child campaign structures and standardized UTM conventions for physical-to-digital acquisition.
+- Translated B2B and B2C customer journeys into product requirements, integration dependencies and QA scenarios.
+- Validated NFC tap logging into HubSpot and coordinated product handoffs for event activation.
+
+**Product scope:** NFC companion app, digital verification, CRM infrastructure, lead management, campaign attribution and onboarding.
+
+[Connected commerce case study](case-studies/nfc-commerce.md) · [Growth infrastructure case study](case-studies/growth-infrastructure.md)
 
 ### VoiceBotics AI — Product Management Intern | May 2025–May 2026
-Supported conversational AI, sales automation and CRM-integrated products through requirements, backlog coordination, technical dependencies, QA and release readiness.
+- Supported delivery of LiveWire AI, Lead Synergy, Dealmaster AI and SummerEQ across conversational AI and sales automation workflows.
+- Coordinated backlog priorities, technical dependencies and release readiness across application, audio processing, CRM and QA workstreams.
+- Worked with engineering on Salesforce and GoHighLevel integration requirements, customer onboarding and lead-response workflows.
+- Supported delivery in an environment using FastAPI, MongoDB, WebSockets, Whisper and GPT-4o.
+- Tracked implementation progress and defects through Basecamp and GitHub, aligning product expectations with engineering execution.
 
-### HCLTech — Senior Software Engineer | Oct 2022–Jan 2024
-Developed enterprise banking solutions for Deutsche Bank, optimizing backend services and database queries while coordinating technical delivery.
+[AI sales automation case study](case-studies/ai-sales-automation.md)
 
-### HCLTech — Software Engineer | Sep 2021–Oct 2022
-Implemented Java/Spring services, REST APIs and application features in enterprise banking workflows.
+### HCLTech — Deutsche Bank client engagement
+#### Senior Software Engineer | Oct 2022–Jan 2024
+- Developed and optimized enterprise banking applications supporting $10M+ in daily transactions.
+- Improved Oracle SQL query performance and backend responsiveness while maintaining functional correctness.
+- Developed Java and Spring Boot services and REST APIs supporting banking business workflows.
+- Coordinated defect resolution, regression testing and release dependencies with QA and product stakeholders.
+- Contributed to audit readiness and operational reliability through engineering improvements.
 
-### University of Colorado Boulder — Leadership & Operations | 2024–2025
-President of Outreach, GPSG; Engineering Management Course Facilitator; Junior Director of Professional Development, AAEIO. Represented graduate student interests, coordinated institutional stakeholders and supported graduate course operations.
+#### Software Engineer | Sep 2021–Oct 2022
+- Implemented backend business logic, REST endpoints and application features using Java, Spring MVC, SQL and Angular.
+- Translated functional requirements into tested software within Agile delivery cycles.
+- Investigated application defects and collaborated with engineering and QA on fixes and integration testing.
 
-[Explore detailed professional experience →](experience/README.md)
+[Enterprise banking case study](case-studies/enterprise-banking.md)
+
+### University of Colorado Boulder
+#### Engineering Management Course Facilitator | May–Dec 2025
+- Supported 18 graduate courses and resolved 300+ student cases across academic and operational workflows.
+- Identified recurring student issues and improved guidance and escalation processes.
+- Coordinated with instructors and students to maintain continuity across concurrent courses.
+
+#### GPSG President of Outreach | May 2024–May 2025
+- Represented graduate students across institutional committees and campus partnerships.
+- Coordinated stakeholder input on graduate housing, student health insurance, teaching assistant agreements and recreation access.
+- Contributed to faculty course questionnaire discussions and graduate student engagement initiatives.
+
+#### AAEIO Junior Director – Professional Development | Feb 2024–May 2025
+- Supported professional development and community engagement initiatives.
+
+[Leadership case study](case-studies/leadership.md)
+
+[Full experience](experience/README.md)
 
 ## Professional case studies
 
@@ -62,14 +103,39 @@ Selected product management work samples.
 | [Release readiness playbook](artifacts/release-readiness.md) | QA, dependencies and launch governance |
 | [Evidence-led roadmap](artifacts/roadmap.md) | Prioritization and strategic tradeoffs |
 
-## Selected functional products
+## Selected product projects
 
-Independent prototypes built with synthetic data to demonstrate hands-on product thinking.
+### SignalIQ V3 — Customer intelligence and product strategy
+[Live demo](https://shrishtijoshi04.github.io/SignalIQ/) · [Repository](https://github.com/shrishtijoshi04/SignalIQ) · [Case study](https://github.com/shrishtijoshi04/SignalIQ/blob/main/docs/CASE_STUDY.md)
 
-| Product | Functionality | Explore |
-|---|---|---|
-| SignalIQ V3 | Rule-based feedback classification, segment analytics, RICE prioritization and roadmap planning | [Demo](https://shrishtijoshi04.github.io/SignalIQ/) · [Source](https://github.com/shrishtijoshi04/SignalIQ) · [Case study](https://github.com/shrishtijoshi04/SignalIQ/blob/main/docs/CASE_STUDY.md) |
-| GrowthOS V2 | Funnel analytics, cohort retention, A/B testing, unit economics, budget simulation and experiment management | [Demo](https://shrishtijoshi04.github.io/GrowthOS/) · [Source](https://github.com/shrishtijoshi04/GrowthOS) · [Case study](https://github.com/shrishtijoshi04/GrowthOS/blob/main/docs/CASE_STUDY.md) |
+**Problem:** Product teams need to turn fragmented feedback into evidence-backed roadmap decisions.
+
+- Built a feedback workspace with CSV ingestion, rule-based topic and sentiment classification, customer segmentation and evidence exploration.
+- Designed editable RICE prioritization, roadmap planning and executive reporting.
+- Developed a local-first JavaScript prototype with synthetic feedback and regression tests.
+
+**Product skills:** Discovery, customer insights, prioritization, analytics, roadmap strategy and MVP delivery.
+
+### GrowthOS V2 — Growth experimentation and revenue intelligence
+[Live demo](https://shrishtijoshi04.github.io/GrowthOS/) · [Repository](https://github.com/shrishtijoshi04/GrowthOS) · [Case study](https://github.com/shrishtijoshi04/GrowthOS/blob/main/docs/CASE_STUDY.md)
+
+**Problem:** Growth teams need a consistent way to diagnose funnel friction, evaluate experiments and compare acquisition investments.
+
+- Built funnel analytics, cohort retention, channel attribution and validated CSV ingestion.
+- Implemented A/B test analysis, confidence intervals, sample-size planning, LTV-to-CAC and payback calculations.
+- Developed an interactive budget simulator, ICE prioritization and a browser-persistent experiment board.
+- Published PRD, architecture, product strategy, case study and regression tests.
+
+**Product skills:** Growth strategy, experimentation, monetization analytics, financial modeling and technical execution.
+
+Both applications are independent prototypes using synthetic demonstration data.
+
+## Academic product and systems engineering
+
+- **Today-Skin:** AI-enabled skincare dispenser concept, customer interviews, dermatologist feedback, hardware feasibility, MVP requirements and product pitch.
+- **Waymo Driver MBSE study:** Operational design domains, requirements traceability, digital threads, simulation and lifecycle validation.
+
+[Explore academic projects](academic/README.md)
 
 ## Core expertise
 
