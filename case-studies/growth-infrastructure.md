@@ -70,3 +70,8 @@ flowchart TD
 ```
 
 Campaign identifiers, interaction records and contact identity are separate concepts. Lead scoring and sales prioritization represent design requirements; attribution reporting does not establish incremental impact.
+
+## Customer journeys
+
+- [B2B vendor onboarding](../journeys/vendor-onboarding.md)
+- [Creator acquisition and activation](../journeys/creator-activation.md)
