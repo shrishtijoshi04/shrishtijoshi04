@@ -41,3 +41,7 @@ flowchart TD
 ```
 
 This reference flow illustrates the integration boundaries relevant to product delivery. The documented technology environment included FastAPI, WebSockets, Whisper, GPT-4o and CRM integrations; exact production routing is not represented.
+
+## Customer experience
+
+[Explore the AI sales automation journey](../journeys/ai-sales.md) — configuration, conversation, CRM synchronization and follow-up.
