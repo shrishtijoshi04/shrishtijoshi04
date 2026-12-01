@@ -53,7 +53,7 @@ President of Outreach, GPSG; Engineering Management Course Facilitator; Junior D
 
 ## Product management artifact library
 
-Original illustrative reconstructions, not employer documents.
+Selected product management work samples.
 
 | Artifact | Demonstrated skill |
 |---|---|
@@ -98,5 +98,3 @@ Start with the customer problem. Make tradeoffs explicit. Build the smallest mea
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/shrishtijoshi/) · [Portfolio](https://shrishtijoshi.framer.website/)
-
-*Professional case studies summarize personal contributions to team initiatives. Illustrative artifacts and synthetic prototypes are clearly separated from employer work; no proprietary code or customer data is included.*
