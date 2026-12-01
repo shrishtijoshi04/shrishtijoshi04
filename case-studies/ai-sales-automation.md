@@ -1,23 +1,40 @@
 # Delivering AI-enabled sales workflows
 **VoiceBotics AI | Product management and technical delivery**
 
-## Context
-Sales automation products need to coordinate conversational interfaces, CRM records and asynchronous processing while maintaining reliable handoffs.
+## Business context
+VoiceBotics AI develops AI-enabled sales and workflow automation products. The product challenge is to connect conversational experiences with reliable business actions: capturing information, updating CRM records and enabling timely follow-up.
 
-## My contribution
-Supported product and engineering coordination across conversational AI, lead management and workflow automation. Helped translate requirements into delivery priorities, track dependencies and support QA and release readiness.
+The portfolio included LiveWire AI, Lead Synergy, Dealmaster AI and SummerEQ. Delivery required coordination across application interfaces, audio processing, backend services, CRM integrations and QA.
 
-## Technical considerations
-The product environment included CRM integrations, API services, audio processing and AI-enabled workflows. My role was to bridge requirements and delivery.
+## My ownership
+As a Product Management Intern, I supported backlog prioritization, requirements clarification, dependency tracking and release readiness. I worked with product owners and engineering workstreams to align expected user behavior with implementation and testing. I did not own the underlying AI model architecture.
 
-## Decision framework
-Prioritize the core user journey before secondary automation. Define expected CRM state changes and error handling. Test missing fields, duplicate events, delayed responses and failed integrations before release.
+## Technical delivery
+The technology environment included FastAPI, MongoDB, WebSockets, Whisper, GPT-4o, Salesforce and GoHighLevel. Basecamp and GitHub supported delivery coordination.
 
-## Evidence and outcomes
-Contributed to onboarding and lead-response improvements and deployment process improvements.
+| Integration boundary | Product concern |
+|---|---|
+| Audio to speech processing | Input quality and response delays |
+| AI workflow to application | Useful, understandable output |
+| Application to CRM | Required fields, record consistency and failed updates |
+| Engineering to QA | Clear acceptance criteria and regression coverage |
 
-## Proposed validation
-Measure time to first successful workflow, lead response time, integration success, duplicate records and release defects. Pair automated checks with human review of AI-generated outputs.
+## Execution and decisions
+- Coordinated requirements and backlog priorities across the application, audio, CRM and QA workstreams.
+- Tracked technical dependencies and implementation progress so downstream teams could prepare for integration.
+- Supported customer onboarding and lead-response workflows through CRM requirements clarification.
+- Helped coordinate defect resolution and release readiness using Basecamp and GitHub.
+
+The product delivery approach prioritized the core workflow before secondary automation. Missing fields, duplicate records, delayed responses and failed integrations are important acceptance scenarios for this type of product.
+
+## Outcomes
+Contributed to improvements in onboarding, lead-response workflows and deployment processes. The scope covered four named products and multiple technical workstreams. Quantitative before-and-after results are not established in the published experience record, so the case study does not assign numerical lift to my contribution.
+
+## Measurement framework
+Track time to first successful workflow, lead response time, CRM update success, duplicate records and release defects. Pair automated checks with human review of AI-generated outputs.
+
+## Lessons learned
+AI output quality alone does not determine product reliability. A useful sales automation experience must also preserve correct workflow state and support recovery when integrations fail. My engineering background helped me translate these boundaries into delivery conversations and testable requirements.
 
 ## Conversational AI workflow — conceptual
 
