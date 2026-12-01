@@ -52,7 +52,7 @@ San Francisco Bay Area | Open to Product Management, Growth PM, Technical PM and
 [AI sales automation case study](case-studies/ai-sales-automation.md)
 
 ### HCLTech — Deutsche Bank client engagement
-#### Senior Software Engineer | Oct 2022–Jan 2024
+#### Senior Software Engineer | Oct 2022–Dec 2023
 - Developed and optimized enterprise banking applications supporting $10M+ in daily transactions.
 - Improved Oracle SQL query performance and backend responsiveness while maintaining functional correctness.
 - Developed Java and Spring Boot services and REST APIs supporting banking business workflows.
@@ -181,7 +181,7 @@ Both applications are independent prototypes using synthetic demonstration data.
 
 **Ramaiah Institute of Technology** — BE Electronics & Instrumentation (2021)
 
-Certified ScrumMaster (CSM) · CAPM · AWS Certified Cloud Practitioner · Google Data Analytics
+Certified ScrumMaster (CSM) · CAPM · AWS Certified Cloud Practitioner · Google Project Management Certificate · Google Data Analytics Certificate
 
 ## Product philosophy
 
