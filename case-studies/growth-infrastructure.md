@@ -1,5 +1,5 @@
 # Building measurable growth infrastructure
-**WRTH | Growth product management | Sanitized professional case study**
+**WRTH | Growth product management | Professional case study**
 
 ## Problem
 Campaigns spanning events, web forms and physical touchpoints can produce fragmented lead records and inconsistent acquisition reporting.
@@ -14,7 +14,7 @@ Established campaign taxonomy and tracking requirements, shaped CRM lead scoring
 - Treat lead scoring as a prioritization hypothesis, not a guarantee of purchase intent.
 
 ## Execution
-Defined tracking conventions for QR and NFC journeys, coordinated form attribution requirements and verified tap logging into CRM. Lead scoring and broader growth initiatives were developed as part of the growth roadmap; no incremental revenue is claimed.
+Defined tracking conventions for QR and NFC journeys, coordinated form attribution requirements and verified tap logging into CRM. Lead scoring and broader growth initiatives were developed as part of the growth roadmap.
 
 ## Measurement and validation
 Track valid attribution coverage, qualified lead rate, activation and progression to sales opportunities. Compare cohorts using consistent windows and deduplicate contacts. Validate scoring against observed downstream conversion before changing thresholds.
