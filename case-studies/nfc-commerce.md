@@ -26,3 +26,31 @@ Translated requirements into phased scope, coordinated handoffs and supported va
 
 ## Learning
 Decouple the customer-facing MVP from downstream integration complexity. Validate the full journey and failure states before scaling.
+
+## Product architecture — conceptual
+
+```mermaid
+flowchart TD
+ subgraph Operator["Operator experience"]
+ A["Android NFC companion"] --> B["Read / write tag"]
+ A --> C["Configure verification link"]
+ end
+ C --> D["Identifier and tag registry"]
+ B --> E["Physical NFC tag"]
+ E --> F["Customer mobile browser"]
+ F --> G["Verification page"]
+ G --> D
+ G --> H["Interaction event"]
+ H --> I["Campaign attribution"]
+ I --> J["CRM reporting"]
+ D -. Future integration .-> K["Inventory system"]
+ A -. Future integration .-> L["Unified identity"]
+ classDef core fill:#dbeafe,stroke:#2563eb,color:#172554
+ classDef growth fill:#d1fae5,stroke:#059669,color:#064e3b
+ classDef future fill:#f1f5f9,stroke:#64748b,color:#334155
+ class A,B,C,D,E,F,G core
+ class H,I,J growth
+ class K,L future
+```
+
+The initial scope separates tag configuration and verification from downstream inventory and identity dependencies. A valid link resolves a digital record; it does not establish physical authenticity. Campaign tap logging into CRM was validated.
