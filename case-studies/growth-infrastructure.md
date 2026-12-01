@@ -1,26 +1,46 @@
 # Building measurable growth infrastructure
 **WRTH | Growth product management | Professional case study**
 
-## Problem
-Campaigns spanning events, web forms and physical touchpoints can produce fragmented lead records and inconsistent acquisition reporting.
+## Business context
+At WRTH, acquisition spans physical events, website journeys, vendor inquiries and creator programs. Without a common measurement model, these touchpoints can generate disconnected contact records and make it difficult to understand which initiatives contribute to qualified pipeline.
 
-## My contribution
-Established campaign taxonomy and tracking requirements, shaped CRM lead scoring and segmentation, and coordinated campaign-to-CRM workflows with marketing and engineering.
+The growth problem was therefore both commercial and technical: establish a consistent way to capture demand, preserve its source and support meaningful follow-up.
 
-## Product decisions
-- Use a consistent parent/child campaign model for reporting across initiatives.
-- Capture source, medium, campaign and content identifiers at entry points.
-- Separate contact identity, campaign membership and interaction events.
-- Treat lead scoring as a prioritization hypothesis, not a guarantee of purchase intent.
+## My ownership
+Across my founding PM and VP of Product Growth responsibilities, I shaped campaign taxonomy, CRM attribution, lead scoring and segmentation requirements. I coordinated with marketing, product and engineering on landing pages, form capture, campaign reporting and activation workflows.
+
+## Strategy and decisions
+| Decision | Rationale |
+|---|---|
+| Parent/child campaign hierarchy | Compare individual events while retaining an aggregate view |
+| Standard source, medium, campaign and content fields | Make physical and digital entry points comparable |
+| Separate contact identity from interaction events | Preserve repeat engagement without inflating unique leads |
+| Define lead scoring as a prioritization tool | Support follow-up without treating engagement as guaranteed purchase intent |
+| Capture attribution at the form and touchpoint | Reduce loss of campaign context during registration |
 
 ## Execution
-Defined tracking conventions for QR and NFC journeys, coordinated form attribution requirements and verified tap logging into CRM. Lead scoring and broader growth initiatives were developed as part of the growth roadmap.
+- Established campaign conventions for QR and NFC interactions, including touchpoint-level identifiers.
+- Coordinated HubSpot campaign and form requirements for event registration, vendor onboarding and creator acquisition.
+- Defined contact segmentation and lead scoring requirements as part of the growth roadmap.
+- Validated NFC tap logging into CRM and used that evidence to connect technical delivery with growth reporting.
+- Shaped Creator Academy signup attribution requirements, including hidden campaign fields and contact-type capture.
+
+## Outcomes and evidence
+The work established a common measurement approach across physical and digital acquisition channels. NFC tap logging into HubSpot was validated. Campaign taxonomy, form attribution and lead management requirements provided a foundation for comparing initiatives and prioritizing follow-up. Lead scoring calibration and downstream conversion impact remain separate validation questions.
 
 ## Measurement and validation
-Track valid attribution coverage, qualified lead rate, activation and progression to sales opportunities. Compare cohorts using consistent windows and deduplicate contacts. Validate scoring against observed downstream conversion before changing thresholds.
+| Metric | Business question |
+|---|---|
+| Attribution coverage | Can eligible interactions be tied to a known campaign? |
+| Qualified lead rate | Are acquisition channels attracting relevant contacts? |
+| Activation rate | Are eligible customers reaching meaningful value? |
+| Opportunity progression | Are qualified contacts moving into the sales process? |
+| Time to response | Are leads receiving timely follow-up? |
 
-## Learning
-Instrumentation is a product capability: without trustworthy event definitions and ownership, optimization becomes guesswork.
+Compare consistent cohorts and observation windows, reconcile identity and audit missing metadata before interpreting results.
+
+## Lessons learned
+Growth infrastructure is not simply a reporting project. Campaign taxonomy, identity, event definitions and CRM ownership influence whether a team can make reliable decisions. Attribution provides a view of observed journeys; controlled experiments are needed to establish incremental impact.
 
 ## Physical-to-digital acquisition — conceptual
 
