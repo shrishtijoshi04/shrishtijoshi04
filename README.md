@@ -45,7 +45,7 @@ Independent product concepts addressing real-world business challenges. The road
 | Initiative | Product discipline | Status |
 |---|---|---|
 | [SignalIQ](https://github.com/shrishtijoshi04/SignalIQ) | AI product discovery | V3 prototype published |
-| [GrowthOS](https://github.com/shrishtijoshi04/GrowthOS) | Growth analytics | V1 prototype published |
+| [GrowthOS](https://github.com/shrishtijoshi04/GrowthOS) | Growth analytics | V2 prototype published |
 | AssetPass | Technical product management | Planned |
 | ResolveAI | Enterprise AI automation | Planned |
 | PrioritizeIQ | Product investment strategy | Planned |
