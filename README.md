@@ -1,321 +1,102 @@
-# Hi, I'm Shrishti Joshi 👋
+# Shrishti Joshi
 
-### Product Manager | AI & B2B SaaS | Growth Strategy | Technical Innovation
+### Product Leader | AI & B2B SaaS | Growth Strategy | Technical Product Management
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/shrishtijoshi/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-181717?style=for-the-badge&logo=framer)](https://shrishtijoshi.framer.website/)
+I turn complex technical and business problems into customer-focused products, measurable growth systems and executable roadmaps. Currently VP of Product Growth at WRTH, with a foundation in enterprise software engineering and a master's in Engineering Management from CU Boulder.
 
-## About Me
+[LinkedIn](https://www.linkedin.com/in/shrishtijoshi/) · [Professional website](https://shrishtijoshi.framer.website/) · [Experience](experience/README.md) · [Product artifacts](artifacts/README.md)
 
-Product leader with an enterprise software engineering foundation, building AI-native B2B SaaS products from discovery through delivery and growth.
+San Francisco Bay Area | Open to Product Management, Growth PM, Technical PM and Technical Project Management opportunities across the US.
 
-Currently VP of Product Growth at WRTH. Previously developed enterprise banking software at HCLTech. MS in Engineering Management, University of Colorado Boulder (4.0 GPA).
+## Career impact
 
-**My focus:** AI products · Zero-to-one development · Growth infrastructure · Technical product execution
-
-## 🏆 Career Highlights
-
-- **Product leadership:** Advanced from Founding Product Manager to VP of Product Growth at WRTH, leading a five-member team across product and growth initiatives.
-- **Product launch:** Led product development of an NFC companion application connecting physical assets to digital verification and campaign attribution.
-- **Growth infrastructure:** Established QR/NFC campaign tracking standards, HubSpot campaign hierarchies and CRM attribution workflows.
-- **Technical ownership:** Drove 15+ product and technical decisions spanning authentication, verification URLs, database infrastructure and integrations.
-- **AI SaaS:** Contributed to conversational AI, intelligent lead management and workflow automation products at VoiceBotics AI.
-- **Enterprise engineering:** Developed banking solutions for Deutsche Bank supporting $10M+ in daily transactions.
-- **University leadership:** Served as President of Outreach at CU Boulder, representing graduate student interests in institutional initiatives.
-
-## 🎯 Core Competencies
-
-| Product Management | Growth & Business Strategy | Technical Execution |
-|---|---|---|
-| Product Strategy | Growth Strategy | System Architecture |
-| Product Discovery | Go-to-Market Strategy | API Integrations |
-| Product Roadmapping | Customer Acquisition | Artificial Intelligence |
-| Zero-to-One Development | Customer Activation | Generative AI |
-| MVP Development | Growth Experimentation | Database Management |
-| PRDs & User Stories | Product Analytics | Agile & SDLC |
-| Backlog Prioritization | Funnel Optimization | Release Management |
-| Competitive Analysis | CRM Automation | Technical Requirements |
-| Stakeholder Management | Business Intelligence | User Acceptance Testing |
-| Cross-functional Leadership | Revenue Optimization | Risk & Dependency Management |
-
-## 🚀 Featured Product Portfolio
-
-Independent product concepts addressing real-world business challenges. The roadmap distinguishes published prototypes from proposed capabilities.
-
-| Initiative | Product discipline | Status |
-|---|---|---|
-| [SignalIQ](https://github.com/shrishtijoshi04/SignalIQ) | AI product discovery | V3 prototype published |
-| [GrowthOS](https://github.com/shrishtijoshi04/GrowthOS) | Growth analytics | V2 prototype published |
-| AssetPass | Technical product management | Planned |
-| ResolveAI | Enterprise AI automation | Planned |
-| PrioritizeIQ | Product investment strategy | Planned |
-| DeliveryIQ | Engineering delivery | Planned |
-
-All prototypes will use public or synthetic data, without proprietary employer materials.
-
-### 01. SignalIQ | AI Product Intelligence Platform
-
-[Source code](https://github.com/shrishtijoshi04/SignalIQ) · [Live demo](https://shrishtijoshi04.github.io/SignalIQ/) · [PRD](https://github.com/shrishtijoshi04/SignalIQ/blob/main/docs/PRODUCT.md)
-
-V3 implements local rule-based feedback classification, monthly and segment analytics, evidence-backed recommendations, editable RICE scoring and roadmap horizons, and executive reporting. [Product case study](https://github.com/shrishtijoshi04/SignalIQ/blob/main/docs/CASE_STUDY.md). LLM capabilities remain proposed.
-
-An AI-powered platform designed to transform unstructured customer feedback, support tickets and feature requests into actionable product insights and prioritized opportunities.
-
-**Problem:** Product teams struggle to consolidate fragmented customer feedback and identify high-value opportunities.
-
-**Proposed Solution:**
-- AI-powered feedback classification and sentiment analysis
-- Automated customer pain-point identification
-- Feature request clustering and prioritization
-- Evidence-based product recommendations
-- Centralized product intelligence dashboard
-
-**Business Value:** Accelerate product discovery and improve strategic decision-making.
-
-**Proposed Technology:** Python, LLMs, RAG, FastAPI
-
-**Focus:** AI Product Management, Customer Discovery, Product Strategy
-
-
----
-
-### 02. GrowthOS | SaaS Growth Intelligence Engine
-
-A data-driven growth intelligence platform designed to identify conversion bottlenecks, customer churn risks, retention patterns and revenue opportunities.
-
-**Problem:** SaaS businesses often struggle to identify where customers disengage and which growth initiatives generate meaningful returns.
-
-**Proposed Solution:**
-- Customer acquisition and activation funnels
-- Cohort analysis and retention tracking
-- Customer segmentation and churn risk analysis
-- A/B testing and experimentation dashboard
-- Revenue and growth opportunity modeling
-
-**Business Value:** Optimize acquisition, activation, retention and monetization.
-
-**Proposed Technology:** Python, SQL, Streamlit, Predictive Analytics
-
-**Focus:** Growth Product Management, Experimentation, Product Analytics
-
-
----
-
-### 03. AssetPass | Digital Product Passport
-
-A physical-to-digital product platform designed to enable NFC-powered verification, digital ownership records, product traceability and customer engagement.
-
-**Problem:** Physical products often lack accessible digital identity, authenticity verification and post-purchase engagement mechanisms.
-
-**Proposed Solution:**
-- Unique digital product identities
-- NFC-enabled product verification
-- Digital ownership records
-- Product lifecycle and interaction tracking
-- Customer engagement and attribution analytics
-
-**Business Value:** Strengthen product trust, transparency and post-purchase engagement.
-
-**Proposed Technology:** NFC, Supabase, REST APIs
-
-**Focus:** Technical Product Management, System Architecture, MVP Development
-
-
----
-
-### 04. ResolveAI | Intelligent Exception Management
-
-An AI-powered operational platform designed to transform fragmented business exceptions into structured, prioritized and trackable resolution workflows.
-
-**Problem:** Critical operational issues frequently remain scattered across emails, communication channels and disconnected systems.
-
-**Proposed Solution:**
-- Automated exception detection and classification
-- Intelligent case creation and prioritization
-- Ownership assignment and escalation workflows
-- SLA and resolution tracking
-- Operational intelligence dashboard
-
-**Business Value:** Reduce operational friction, improve accountability and streamline exception resolution.
-
-**Proposed Technology:** Agentic AI, Python, FastAPI, Workflow Automation
-
-**Focus:** Enterprise SaaS, AI Automation, Product Innovation
-
-
----
-
-### 05. PrioritizeIQ | Product Investment Decision Engine
-
-A strategic decision-support platform designed to evaluate product opportunities based on customer impact, revenue potential, engineering effort and business alignment.
-
-**Problem:** Product teams face competing priorities, limited engineering resources and inconsistent investment decisions.
-
-**Proposed Solution:**
-- RICE and weighted prioritization models
-- Revenue potential and ROI modeling
-- Engineering effort and resource assessment
-- Strategic alignment scoring
-- Scenario-based roadmap planning
-
-**Business Value:** Maximize product investment returns and optimize resource allocation.
-
-**Proposed Technology:** Python, SQL, RICE Scoring, ROI Modeling
-
-**Focus:** Product Strategy, Roadmapping, Business Intelligence
-
-
----
-
-### 06. DeliveryIQ | Engineering Delivery Intelligence
-
-An engineering intelligence platform designed to identify delivery risks, technical dependencies, sprint bottlenecks and release readiness gaps.
-
-**Problem:** Engineering teams often lack consolidated visibility into delivery risks, dependencies and release predictability.
-
-**Proposed Solution:**
-- Sprint performance and velocity analytics
-- Technical dependency mapping
-- Automated delivery risk identification
-- Release readiness assessment
-- Executive delivery intelligence dashboard
-
-**Business Value:** Improve delivery predictability, engineering efficiency and stakeholder visibility.
-
-**Proposed Technology:** Python, Jira APIs, SQL, Data Visualization
-
-**Focus:** Technical Project Management, Agile, SDLC
-
-
----
-
-## 📐 Product Development Methodology
-
-Each portfolio initiative is designed to demonstrate the complete product lifecycle, from identifying a business problem to developing and evaluating a functional solution.
-
-| Stage | Deliverables |
+| Milestone | Evidence of scope |
 |---|---|
-| Discovery | Problem Definition, Customer Research, Market Analysis |
-| Strategy | Product Vision, Competitive Analysis, Business Model |
-| Planning | PRD, User Stories, Roadmap, Prioritization |
-| Design | User Personas, User Journeys, Wireframes, Prototypes |
-| Architecture | System Design, Data Models, API Specifications |
-| Development | Functional MVP, Source Code, Technical Documentation |
-| Validation | QA, UAT, Test Cases, User Feedback |
-| Growth | Success Metrics, KPIs, Experimentation Framework |
-| Commercialization | GTM Strategy, Pricing, Scalability Planning |
+| Founding PM → VP of Product Growth | Progression into product growth leadership at an AI-native commerce startup |
+| Physical-to-digital product development | Defined NFC verification, campaign tracking and phased integration requirements |
+| Growth infrastructure | Established campaign taxonomy, CRM attribution and lead-management requirements |
+| Enterprise engineering | Supported banking systems processing $10M+ in daily transactions |
+| Operational leadership | Supported 18 graduate courses and resolved 300+ student cases |
+| Academic excellence | MS Engineering Management, 4.0/4.0 GPA |
 
+## Professional experience
 
+### WRTH — VP of Product Growth | Oct 2026–present
+Lead growth product strategy across acquisition, activation and commercialization. Establish measurement standards and align product, engineering and go-to-market teams around customer journeys and launch readiness.
 
-## 🛠️ Technical Toolkit
+### WRTH — Founding Product Manager, Growth | May–Sep 2026
+Shaped zero-to-one NFC product requirements, verification experiences, CRM campaign architecture and phased technical delivery. Translated business objectives into actionable product requirements and integration decisions.
 
-### Product & Project Management
+### VoiceBotics AI — Product Management Intern | May 2025–May 2026
+Supported conversational AI, sales automation and CRM-integrated products through requirements, backlog coordination, technical dependencies, QA and release readiness.
 
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
-![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=flat-square&logo=confluence&logoColor=white)
-![ClickUp](https://img.shields.io/badge/ClickUp-7B68EE?style=flat-square&logo=clickup&logoColor=white)
-![Asana](https://img.shields.io/badge/Asana-F06A6A?style=flat-square&logo=asana&logoColor=white)
-![Agile](https://img.shields.io/badge/Agile-2496ED?style=flat-square)
-![Scrum](https://img.shields.io/badge/Scrum-009688?style=flat-square)
+### HCLTech — Senior Software Engineer | Oct 2022–Jan 2024
+Developed enterprise banking solutions for Deutsche Bank, optimizing backend services and database queries while coordinating technical delivery.
 
-### Engineering & Development
+### HCLTech — Software Engineer | Sep 2021–Oct 2022
+Implemented Java/Spring services, REST APIs and application features in enterprise banking workflows.
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-009688?style=flat-square)
+### University of Colorado Boulder — Leadership & Operations | 2024–2025
+President of Outreach, GPSG; Engineering Management Course Facilitator; Junior Director of Professional Development, AAEIO. Represented graduate student interests, coordinated institutional stakeholders and supported graduate course operations.
 
-### AI, Cloud & Databases
+[Explore detailed professional experience →](experience/README.md)
 
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle_SQL-F80000?style=flat-square)
+## Professional case studies
 
-### Growth, CRM & Analytics
-
-![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=flat-square&logo=hubspot&logoColor=white)
-![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square&logo=salesforce&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
-![GoHighLevel](https://img.shields.io/badge/GoHighLevel-1677FF?style=flat-square)
-
-## 💼 Professional Journey
-
-| Organization | Role |
+| Case study | Core capability |
 |---|---|
-| WRTH | VP of Product Growth |
-| WRTH | Founding Product Manager – Growth |
-| VoiceBotics AI | Product Management Intern |
-| CU Boulder – GPSG | President of Outreach |
-| AAEIO CU Boulder | Junior Director – Professional Development |
-| HCLTech | Senior Software Engineer |
-| HCLTech | Software Engineer |
+| [Connected commerce and NFC experiences](case-studies/nfc-commerce.md) | Zero-to-one technical product management |
+| [Building measurable growth infrastructure](case-studies/growth-infrastructure.md) | CRM, attribution and growth strategy |
+| [AI-enabled sales workflows](case-studies/ai-sales-automation.md) | AI SaaS and cross-functional delivery |
+| [Enterprise banking engineering](case-studies/enterprise-banking.md) | APIs, performance and technical execution |
+| [Institutional leadership and service operations](case-studies/leadership.md) | Stakeholder leadership and operational excellence |
 
-## 🎓 Education
+## Product management artifact library
 
-### University of Colorado Boulder
+Original illustrative reconstructions, not employer documents.
 
-**Master of Science in Engineering Management**
+| Artifact | Demonstrated skill |
+|---|---|
+| [Connected asset PRD and conceptual architecture](artifacts/product-requirements.md) | Requirements, scope and system thinking |
+| [Growth measurement framework](artifacts/growth-measurement.md) | Event design, attribution and experimentation |
+| [Release readiness playbook](artifacts/release-readiness.md) | QA, dependencies and launch governance |
+| [Evidence-led roadmap](artifacts/roadmap.md) | Prioritization and strategic tradeoffs |
 
-GPA: 4.0/4.0
+## Selected functional products
 
-Academic Focus: Product Development, Systems Engineering, Project Management, Technology Strategy and Sustainable Marketing.
+Independent prototypes built with synthetic data to demonstrate hands-on product thinking.
 
-### Ramaiah Institute of Technology
+| Product | Functionality | Explore |
+|---|---|---|
+| SignalIQ V3 | Rule-based feedback classification, segment analytics, RICE prioritization and roadmap planning | [Demo](https://shrishtijoshi04.github.io/SignalIQ/) · [Source](https://github.com/shrishtijoshi04/SignalIQ) · [Case study](https://github.com/shrishtijoshi04/SignalIQ/blob/main/docs/CASE_STUDY.md) |
+| GrowthOS V2 | Funnel analytics, cohort retention, A/B testing, unit economics, budget simulation and experiment management | [Demo](https://shrishtijoshi04.github.io/GrowthOS/) · [Source](https://github.com/shrishtijoshi04/GrowthOS) · [Case study](https://github.com/shrishtijoshi04/GrowthOS/blob/main/docs/CASE_STUDY.md) |
 
-**Bachelor of Engineering in Electronics & Instrumentation**
+## Core expertise
 
-Academic Focus: Engineering Design, Control Systems, Programming, Systems Engineering and Analytical Problem-Solving.
+| Product | Growth | Technical delivery |
+|---|---|---|
+| Discovery & strategy | Acquisition & activation | API integrations |
+| PRDs & roadmaps | CRM & attribution | System design |
+| MVP scoping | Experimentation | Agile SDLC |
+| Prioritization | Funnel analytics | QA & release readiness |
+| Stakeholder leadership | Commercialization | Risk & dependencies |
 
-## 📜 Professional Certifications
+**Technical toolkit:** Java, Spring Boot, REST APIs, SQL, Oracle, Python, JavaScript, Angular, Git, FastAPI, MongoDB, Supabase, HubSpot, Salesforce, GoHighLevel, Power BI, Tableau, Excel, Jira, Confluence, ClickUp.
 
-- Certified ScrumMaster (CSM)
-- Certified Associate in Project Management (CAPM)
-- AWS Certified Cloud Practitioner
-- Google Data Analytics
+## Education & certifications
 
-## 💡 My Product Philosophy
+**University of Colorado Boulder** — MS Engineering Management, 4.0/4.0 (2025)
 
-- **Problem First:** Understand the problem before investing in the solution.
-- **Strategic Thinking:** Balance customer value, technical feasibility and business viability.
-- **Data-Driven Decisions:** Use evidence to challenge assumptions and prioritize opportunities.
-- **Technical Excellence:** Build scalable, reliable and sustainable product solutions.
-- **Ownership:** Take accountability from discovery through execution and growth.
-- **Outcome Orientation:** Measure success through customer and business impact, not feature output.
+**Ramaiah Institute of Technology** — BE Electronics & Instrumentation (2021)
 
-## 🤝 Let's Connect
+Certified ScrumMaster (CSM) · CAPM · AWS Certified Cloud Practitioner · Google Data Analytics
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shrishti_Joshi-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/shrishtijoshi/)
-[![Portfolio](https://img.shields.io/badge/Website-Professional_Portfolio-181717?style=for-the-badge&logo=framer)](https://shrishtijoshi.framer.website/)
+## Product philosophy
 
-📍 San Francisco Bay Area, United States
+Start with the customer problem. Make tradeoffs explicit. Build the smallest meaningful solution, validate it with evidence, and measure outcomes rather than feature output.
 
-Open to opportunities in:
+## Connect
 
-- Product Management
-- Technical Product Management
-- Growth Product Management
-- Technical Project Management
+[LinkedIn](https://www.linkedin.com/in/shrishtijoshi/) · [Portfolio](https://shrishtijoshi.framer.website/)
 
-Open to relocation across the United States.
-
----
-
-<div align="center">
-
-### Building Products. Driving Growth. Creating Impact.
-
-*Turning complex problems into products that matter.*
-
-</div>
+*Professional case studies summarize personal contributions to team initiatives. Illustrative artifacts and synthetic prototypes are clearly separated from employer work; no proprietary code or customer data is included.*
