@@ -1,3 +1,5 @@
+<img align="right" src="https://avatars.githubusercontent.com/u/233144592?v=4" width="160" alt="Profile portrait" />
+
 # Shrishti Joshi
 
 ### Product Leader | AI & B2B SaaS | Growth Strategy | Technical Product Management
