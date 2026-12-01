@@ -112,6 +112,10 @@ Selected product management work samples.
 ## Selected product projects
 
 ### SignalIQ V3 — Customer intelligence and product strategy
+
+[![SignalIQ dashboard](https://raw.githubusercontent.com/shrishtijoshi04/SignalIQ/main/signaliq-dashboard.png)](https://shrishtijoshi04.github.io/SignalIQ/)
+
+*Live application dashboard — synthetic demonstration data.*
 [Live demo](https://shrishtijoshi04.github.io/SignalIQ/) · [Repository](https://github.com/shrishtijoshi04/SignalIQ) · [Case study](https://github.com/shrishtijoshi04/SignalIQ/blob/main/docs/CASE_STUDY.md)
 
 **Problem:** Product teams need to turn fragmented feedback into evidence-backed roadmap decisions.
@@ -125,6 +129,10 @@ Selected product management work samples.
 **Product skills:** Discovery, customer insights, prioritization, analytics, roadmap strategy and MVP delivery.
 
 ### GrowthOS V2 — Growth experimentation and revenue intelligence
+
+[![GrowthOS dashboard](https://raw.githubusercontent.com/shrishtijoshi04/GrowthOS/main/growthos-dashboard.png)](https://shrishtijoshi04.github.io/GrowthOS/)
+
+*Live application dashboard — synthetic demonstration data.*
 [Live demo](https://shrishtijoshi04.github.io/GrowthOS/) · [Repository](https://github.com/shrishtijoshi04/GrowthOS) · [Case study](https://github.com/shrishtijoshi04/GrowthOS/blob/main/docs/CASE_STUDY.md)
 
 **Problem:** Growth teams need a consistent way to diagnose funnel friction, evaluate experiments and compare acquisition investments.
