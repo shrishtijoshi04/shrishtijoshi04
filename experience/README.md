@@ -32,5 +32,3 @@
 ### Software Engineer (Sep 2021–Oct 2022)
 - Implemented REST APIs, backend business logic and application features within enterprise banking workflows.
 - Collaborated with QA and product stakeholders to translate requirements into tested software.
-
-Career figures are self-reported; transaction volume describes the supported system, not revenue personally generated.
