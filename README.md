@@ -8,6 +8,8 @@ I turn complex technical and business problems into customer-focused products, m
 
 [LinkedIn](https://www.linkedin.com/in/shrishtijoshi/) · [Professional website](https://shrishtijoshi.framer.website/) · [Experience](experience/README.md) · [Product artifacts](artifacts/README.md)
 
+**[Download my resume (PDF)](https://raw.githubusercontent.com/shrishtijoshi04/shrishtijoshi04/main/SJ_Product.pdf)** · [View resume on GitHub](SJ_Product.pdf)
+
 San Francisco Bay Area | Open to Product Management, Growth PM, Technical PM and Technical Project Management opportunities across the US.
 
 ## Career impact
