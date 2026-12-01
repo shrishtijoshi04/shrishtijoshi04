@@ -1,5 +1,5 @@
 # Engineering reliable enterprise banking applications
-**HCLTech | Deutsche Bank client engagement | Software Engineer → Senior Software Engineer | Sep 2021–Jan 2024**
+**HCLTech | Deutsche Bank client engagement | Software Engineer → Senior Software Engineer | Sep 2021–Dec 2023**
 
 ## Business context
 Enterprise banking applications need dependable transaction processing, responsive access to data and controlled releases. Performance improvements must preserve business correctness, and changes to shared services can affect downstream applications.
