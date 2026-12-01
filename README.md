@@ -44,7 +44,7 @@ Independent product concepts addressing real-world business challenges. The road
 
 | Initiative | Product discipline | Status |
 |---|---|---|
-| [SignalIQ](https://github.com/shrishtijoshi04/SignalIQ) | AI product discovery | V2 prototype published |
+| [SignalIQ](https://github.com/shrishtijoshi04/SignalIQ) | AI product discovery | V3 prototype published |
 | GrowthOS | Growth analytics | Planned |
 | AssetPass | Technical product management | Planned |
 | ResolveAI | Enterprise AI automation | Planned |
@@ -57,7 +57,7 @@ All prototypes will use public or synthetic data, without proprietary employer m
 
 [Source code](https://github.com/shrishtijoshi04/SignalIQ) · [Live demo](https://shrishtijoshi04.github.io/SignalIQ/) · [PRD](https://github.com/shrishtijoshi04/SignalIQ/blob/main/docs/PRODUCT.md)
 
-V2 implements local rule-based feedback classification, segment analytics, interactive evidence charts, RICE scoring and a suggested roadmap. LLM capabilities remain proposed.
+V3 implements local rule-based feedback classification, monthly and segment analytics, evidence-backed recommendations, editable RICE scoring and roadmap horizons, and executive reporting. [Product case study](https://github.com/shrishtijoshi04/SignalIQ/blob/main/docs/CASE_STUDY.md). LLM capabilities remain proposed.
 
 An AI-powered platform designed to transform unstructured customer feedback, support tickets and feature requests into actionable product insights and prioritized opportunities.
 
