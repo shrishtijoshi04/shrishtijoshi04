@@ -16,3 +16,7 @@ Attribution coverage = eligible events with valid campaign metadata / eligible e
 
 ## Experiment example
 Hypothesis: a clearer landing-page CTA improves qualified signup. Randomize eligible visitors; predefine conversion, guardrails, sample size and stopping rule. Report uncertainty and practical impact. Attribution alone does not prove incrementality.
+
+## Extended measurement library
+
+[Growth strategy frameworks](../growth/README.md)
