@@ -1,6 +1,6 @@
 # Product management artifact library
 
-These are original, illustrative reconstructions of professional methods, not employer documents or actual internal specifications.
+Sample frameworks for product planning, measurement and delivery.
 
 | Artifact | Purpose |
 |---|---|
