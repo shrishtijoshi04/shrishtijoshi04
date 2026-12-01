@@ -1,31 +1,49 @@
 # Connecting physical assets to digital experiences
 **WRTH | Technical product management | Professional case study**
 
-## Context and problem
-Physical asset interactions need a consistent digital destination and a measurable customer journey. The product challenge was to make tag interactions useful for customers and growth teams without coupling the initial release to every future platform dependency.
+## Business context
+WRTH is building an AI-native commerce platform for physical assets. NFC creates a bridge between a physical item and a digital experience, but the value is not the tag itself: it is what a customer can do after interacting with it and what the business can learn from that interaction.
 
-## My contribution
-I shaped growth and tracking requirements, coordinated with product and engineering counterparts on customer journeys and technical decisions, and supported QA and activation readiness. I partnered with engineering on implementation.
+The initial product needed to serve two audiences: operators configuring tags and customers opening the associated digital experience. Connecting both journeys without making the MVP dependent on every platform integration was the central challenge.
 
-## Decisions and tradeoffs
-- Prioritize tag reading/writing and verification journeys in the initial scope.
-- Treat inventory synchronization and unified identity as later dependencies rather than blocking initial validation.
-- Separate verification success from marketing attribution; a successful scan should not imply that a physical item is independently authenticated.
-- Define consistent campaign identifiers so physical touchpoints can be evaluated alongside digital acquisition.
+## My ownership
+As Founding Product Manager – Growth, I owned the growth and tracking requirements and worked with product and engineering counterparts to define the B2B and B2C journeys. My responsibilities included translating activation goals into requirements, identifying dependencies, coordinating handoffs and supporting QA. Engineering owned implementation.
 
-## Execution and evidence
-Translated requirements into phased scope, coordinated handoffs and supported validation of campaign tap logging into CRM.
+## Product strategy and technical decisions
+| Decision | Rationale |
+|---|---|
+| Start with Android tag read/write and verification links | Establish a usable end-to-end workflow before expanding scope |
+| Separate tag records from inventory synchronization | Avoid making the first release dependent on inventory integration |
+| Defer unified authentication | Reduce initial integration complexity |
+| Standardize campaign identifiers | Connect physical interactions with digital acquisition reporting |
+| Distinguish verification from authentication of the physical item | Avoid promising a level of assurance the link alone cannot provide |
+
+The technical environment included Supabase for tag-related records and HubSpot for growth attribution. The product requirement was to preserve a consistent relationship between the tag, its digital destination and the interaction record.
+
+## Execution
+1. Defined the core operator and customer journeys and the growth requirements for each.
+2. Worked with product and engineering on phased scope, including future inventory and identity dependencies.
+3. Established campaign metadata requirements for physical touchpoints.
+4. Supported validation of NFC tap logging into HubSpot and coordinated product handoffs for event activation.
+5. Followed up on QA and activation readiness rather than treating feature completion as release completion.
+
+## Outcomes and evidence
+- Defined two customer journeys within a single connected-commerce product.
+- Established phased requirements that separated the initial workflow from future platform integrations.
+- Verified NFC tap logging into HubSpot, demonstrating the connection between a physical interaction and CRM measurement.
 
 ## Measurement plan
 | Metric | Definition |
 |---|---|
-| Verification completion | Successful verification views / eligible attempts |
+| Verification completion | Successful verification views / eligible observed attempts |
 | Activation | Users completing the defined next action / eligible visitors |
 | Attribution coverage | Eligible events with valid campaign identifiers / eligible events |
-| Reliability | Failed interactions / attempted interactions |
+| Failure rate | Failed interactions / observed attempts |
 
-## Learning
-Decouple the customer-facing MVP from downstream integration complexity. Validate the full journey and failure states before scaling.
+These are measurement definitions; conversion baselines and post-launch lift are not established here.
+
+## Lessons learned
+A technically successful tag interaction is only one part of the product. The digital destination, recovery experience and next action determine whether the interaction creates value. Separating core requirements from later integrations makes the MVP easier to validate without losing sight of the longer-term platform strategy.
 
 ## Product architecture — conceptual
 
