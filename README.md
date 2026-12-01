@@ -94,6 +94,10 @@ San Francisco Bay Area | Open to Product Management, Growth PM, Technical PM and
 | [Enterprise banking engineering](case-studies/enterprise-banking.md) | APIs, performance and technical execution |
 | [Institutional leadership and service operations](case-studies/leadership.md) | Stakeholder leadership and operational excellence |
 
+## Growth strategy and measurement
+
+[Explore growth strategy library](growth/README.md) — [Funnels](growth/funnels.md) · [Attribution and lead scoring](growth/attribution.md) · [KPI tree](growth/kpi-tree.md) · [Growth loops](growth/growth-loops.md) · [Experimentation](growth/experimentation.md)
+
 ## Customer journey maps
 
 [Explore six customer journey maps](journeys/README.md) — vendor onboarding, NFC customer experience, creator activation, AI sales workflows and independent product journeys.
