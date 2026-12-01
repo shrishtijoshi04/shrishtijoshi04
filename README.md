@@ -94,6 +94,10 @@ San Francisco Bay Area | Open to Product Management, Growth PM, Technical PM and
 | [Enterprise banking engineering](case-studies/enterprise-banking.md) | APIs, performance and technical execution |
 | [Institutional leadership and service operations](case-studies/leadership.md) | Stakeholder leadership and operational excellence |
 
+## Customer journey maps
+
+[Explore six customer journey maps](journeys/README.md) — vendor onboarding, NFC customer experience, creator activation, AI sales workflows and independent product journeys.
+
 ## Product architecture
 
 [Explore system architecture diagrams](architecture/README.md) — NFC verification, physical-to-digital acquisition, CRM attribution, conversational AI, SignalIQ and GrowthOS.
@@ -124,7 +128,7 @@ Selected product management work samples.
 - Designed editable RICE prioritization, roadmap planning and executive reporting.
 - Developed a local-first JavaScript prototype with synthetic feedback and regression tests.
 
-[System architecture](architecture/README.md#signaliq-v3--customer-intelligence)
+[System architecture](architecture/README.md#signaliq-v3--customer-intelligence) · [Customer journey](journeys/signaliq.md)
 
 **Product skills:** Discovery, customer insights, prioritization, analytics, roadmap strategy and MVP delivery.
 
@@ -142,7 +146,7 @@ Selected product management work samples.
 - Developed an interactive budget simulator, ICE prioritization and a browser-persistent experiment board.
 - Published PRD, architecture, product strategy, case study and regression tests.
 
-[System architecture](architecture/README.md#growthos-v2--growth-intelligence)
+[System architecture](architecture/README.md#growthos-v2--growth-intelligence) · [Customer journey](journeys/growthos.md)
 
 **Product skills:** Growth strategy, experimentation, monetization analytics, financial modeling and technical execution.
 
