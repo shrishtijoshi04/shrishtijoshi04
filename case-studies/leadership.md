@@ -1,17 +1,33 @@
 # Institutional leadership and service operations
-**University of Colorado Boulder | GPSG and Engineering Management**
+**University of Colorado Boulder | GPSG President of Outreach and Engineering Management Course Facilitator**
 
-## Context
-Graduate student needs span multiple departments and institutional decision makers. Service delivery requires clear ownership, communication and escalation.
+## Business context
+Graduate student services span multiple departments and institutional decision makers. Students need clear guidance and timely resolution, while recurring issues can reveal opportunities to improve the underlying service experience.
 
-## My contribution
-As President of Outreach, represented graduate student interests and coordinated with institutional stakeholders on student services and policy-related initiatives. As course facilitator, supported 18 graduate courses and resolved 300+ student cases.
+## My ownership
+As GPSG President of Outreach (May 2024–May 2025), I represented graduate student interests across institutional committees and campus partnerships. As Engineering Management Course Facilitator (May–Dec 2025), I supported course operations and student inquiries across 18 graduate courses.
 
-## Approach
-Collect stakeholder input, distinguish urgent individual issues from recurring systemic issues, identify responsible teams and follow through on communication. Translate recurring questions into opportunities to improve guidance.
+## Stakeholder strategy
+My outreach responsibilities covered graduate housing, student health insurance, teaching assistant agreements, recreation access and faculty course questionnaire discussions. The work required balancing student needs with institutional processes and communicating across groups with different responsibilities.
 
-## Evidence
-Course support and case volume demonstrate operational scope.
+## Execution
+| Workstream | Contribution |
+|---|---|
+| Stakeholder discovery | Represented graduate student needs in institutional discussions |
+| Service coordination | Worked with instructors and students to maintain course continuity |
+| Issue resolution | Supported academic and operational inquiries and escalations |
+| Process improvement | Identified recurring issues and improved guidance |
+| Communication | Coordinated information across stakeholders and responsible teams |
 
-## Product relevance
-Stakeholder discovery, prioritization, escalation, service design and communication are transferable to cross-functional product leadership.
+## Outcomes and evidence
+- Supported **18 graduate courses** across concurrent academic and operational workflows.
+- Resolved **300+ student cases**, demonstrating service delivery scope.
+- Represented graduate students across multiple institutional service and policy portfolios.
+
+## Lessons learned
+Effective stakeholder leadership requires understanding who owns a decision, communicating the problem clearly and following through. Recurring support issues are valuable discovery signals: improving guidance and service design can address the underlying problem rather than repeatedly handling individual symptoms.
+
+## Product management relevance
+This experience informs customer discovery, stakeholder alignment, service design, prioritization, escalation management and cross-functional communication.
+
+[Professional experience](../experience/README.md)
