@@ -54,3 +54,7 @@ flowchart TD
 ```
 
 The initial scope separates tag configuration and verification from downstream inventory and identity dependencies. A valid link resolves a digital record; it does not establish physical authenticity. Campaign tap logging into CRM was validated.
+
+## Customer experience
+
+[Explore the NFC customer journey](../journeys/nfc-customer.md) — discovery, tap, verification, activation and recovery opportunities.
