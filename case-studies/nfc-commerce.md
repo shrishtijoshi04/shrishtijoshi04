@@ -1,11 +1,11 @@
 # Connecting physical assets to digital experiences
-**WRTH | Technical product management | Sanitized professional case study**
+**WRTH | Technical product management | Professional case study**
 
 ## Context and problem
 Physical asset interactions need a consistent digital destination and a measurable customer journey. The product challenge was to make tag interactions useful for customers and growth teams without coupling the initial release to every future platform dependency.
 
 ## My contribution
-I shaped growth and tracking requirements, coordinated with product and engineering counterparts on customer journeys and technical decisions, and supported QA and activation readiness. Engineering implementation was a team effort.
+I shaped growth and tracking requirements, coordinated with product and engineering counterparts on customer journeys and technical decisions, and supported QA and activation readiness. I partnered with engineering on implementation.
 
 ## Decisions and tradeoffs
 - Prioritize tag reading/writing and verification journeys in the initial scope.
@@ -14,7 +14,7 @@ I shaped growth and tracking requirements, coordinated with product and engineer
 - Define consistent campaign identifiers so physical touchpoints can be evaluated alongside digital acquisition.
 
 ## Execution and evidence
-Translated requirements into phased scope, coordinated handoffs and supported validation of campaign tap logging into CRM. Full production rollout and commercial outcomes are not asserted.
+Translated requirements into phased scope, coordinated handoffs and supported validation of campaign tap logging into CRM.
 
 ## Measurement plan
 | Metric | Definition |
