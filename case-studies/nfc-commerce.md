@@ -58,3 +58,7 @@ The initial scope separates tag configuration and verification from downstream i
 ## Customer experience
 
 [Explore the NFC customer journey](../journeys/nfc-customer.md) — discovery, tap, verification, activation and recovery opportunities.
+
+## Growth measurement and expansion
+
+[Physical-to-digital growth loop](../growth/growth-loops.md) · [NFC acquisition funnel](../growth/funnels.md) · [Campaign attribution](../growth/attribution.md)
