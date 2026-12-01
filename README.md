@@ -183,7 +183,13 @@ Both applications are independent prototypes using synthetic demonstration data.
 
 **Ramaiah Institute of Technology** — BE Electronics & Instrumentation (2021)
 
-Certified ScrumMaster (CSM) · CAPM · AWS Certified Cloud Practitioner · Google Project Management Certificate · Google Data Analytics Certificate
+[![Certified ScrumMaster (CSM)](https://img.shields.io/badge/CSM-Scrum%20Alliance-2563eb?style=flat-square)](https://www.scrumalliance.org/get-certified/scrum-master-track/certified-scrummaster)
+[![Certified Associate in Project Management (CAPM)](https://img.shields.io/badge/CAPM-PMI-6940a5?style=flat-square)](https://www.pmi.org/certifications/certified-associate-capm)
+[![AWS Certified Cloud Practitioner](https://img.shields.io/badge/AWS%20Cloud%20Practitioner-AWS-9a5700?style=flat-square)](https://aws.amazon.com/certification/certified-cloud-practitioner/)
+[![Google Project Management Certificate](https://img.shields.io/badge/Google%20PM-Google-176b45?style=flat-square)](https://grow.google/intl/ssa-en/google-career-certificates/)
+[![Google Data Analytics Certificate](https://img.shields.io/badge/Google%20DA-Google-176b45?style=flat-square)](https://grow.google/intl/ssa-en/google-career-certificates/)
+
+[Explore certifications, issuing organizations and competencies](certifications/README.md)
 
 ## Product philosophy
 
