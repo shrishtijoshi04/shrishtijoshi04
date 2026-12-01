@@ -11,7 +11,7 @@ As President of Outreach, represented graduate student interests and coordinated
 Collect stakeholder input, distinguish urgent individual issues from recurring systemic issues, identify responsible teams and follow through on communication. Translate recurring questions into opportunities to improve guidance.
 
 ## Evidence
-Course support and case volume demonstrate operational scope. Policy changes are not attributed solely to my work.
+Course support and case volume demonstrate operational scope.
 
 ## Product relevance
 Stakeholder discovery, prioritization, escalation, service design and communication are transferable to cross-functional product leadership.
