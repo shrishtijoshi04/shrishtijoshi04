@@ -75,3 +75,7 @@ Campaign identifiers, interaction records and contact identity are separate conc
 
 - [B2B vendor onboarding](../journeys/vendor-onboarding.md)
 - [Creator acquisition and activation](../journeys/creator-activation.md)
+
+## Growth strategy work samples
+
+[Acquisition funnel](../growth/funnels.md) · [Attribution and lead scoring](../growth/attribution.md) · [KPI tree](../growth/kpi-tree.md) · [Experimentation](../growth/experimentation.md)
